@@ -4,7 +4,7 @@
 - [User Guide (coming soon)](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/Guide)
 - [List of Commands (coming soon)](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/Commands)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/FAQ)
-- [Major Version Changes (coming soon)](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/Major-Version-Changes)
+- [Major Version Changes](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/Nether-Access-Controller/releases)
 
 ## Project Planning
