@@ -3,7 +3,7 @@
 - [What is Nether Access Controller?](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/What-is-this%3F)
 - [User Guide](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/Guide)
 - [List of Commands](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/Commands)
-- [FAQ (coming soon)](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/FAQ)
+- [FAQ](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/FAQ)
 - [Major Version Changes](https://github.com/dmccoystephenson/Nether-Access-Controller/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/Nether-Access-Controller/releases)
 
