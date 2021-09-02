@@ -1,2 +1,2 @@
 # What is Nether Access Controller?
-Nether Access Controller is a tool that allows operators to control access to the nether. It is essentially a whitelist for nether access. Operators can allow or deny access and view who has access. Both creation and usage can be prevented through the use of this tool.
+Nether Access Controller is a Minecraft plugin that allows operators to control access to the nether. It is essentially a whitelist for nether access. Operators can allow or deny access and view who has access. Both creation and usage can be prevented through the use of this tool.
